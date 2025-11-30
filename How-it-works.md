@@ -1,5 +1,7 @@
 UnitedTrade adds quests in the form of **trade orders** to your server, giving players a more engaging way to earn money than simply selling blocks to NPC traders.
 
+![A trade point](https://imgur.com/a/vFoKLsc)
+
 You set up **trade points** and **dropoff locations** in the world, where players can pick up randomly generated **trade order books**. If they gather the required resources and return them within the order's time limit, they will get paid by the contractor. If they miss the deadline, they may even have to pay a contractual penalty fee! 
 
 ## Fully customizable
