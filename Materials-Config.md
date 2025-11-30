@@ -1,5 +1,3 @@
-# Materials Config
-
 File: materials.yml
 
 Defines the groups and prices of materials that the order generator will use for new trade orders. The depth of the definition tree is arbitrary, but the node used in order templates **must** contain the two sections _price_ and _materials_.
