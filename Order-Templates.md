@@ -101,9 +101,7 @@ wood:
       price: 12
       materials:
         - BIRCH_FENCE
-        - BIRCH_FENCE_GATE
         - OAK_FENCE
-        - OAK_FENCE_GATE
     parts:
       price: 10
       materials:
