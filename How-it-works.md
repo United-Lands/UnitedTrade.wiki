@@ -4,6 +4,9 @@ UnitedTrade adds quests in the form of **trade orders** to your server, giving p
 
 You set up **trade points** and **dropoff locations** in the world, where players can pick up randomly generated **trade order books**. If they gather the required resources and return them within the order's time limit, they will get paid by the contractor. If they miss the deadline, they may even have to pay a contractual penalty fee! 
 
+![Trade order view 1](https://i.ibb.co/39HHYkfr/2025-11-30-22-56-22.png)
+![Trade order view 2](https://i.ibb.co/Gf50tgDF/2025-11-30-22-56-24.png)
+
 ## Fully customizable
 
 Both the order generation and the materials to pick from are fully customizable via **order template files** and the **materials config**. You can make anything from simple beginner orders to time-consuming quests for the rarest of materials, **including ItemsAdder custom item support**.
