@@ -30,7 +30,7 @@ wood:
         - MANGROVE_PLANKS
         - PALE_OAK_PLANKS
     fences:
-      price: 10
+      price: 16
       materials:
         - MANGROVE_FENCE
         - MANGROVE_FENCE_GATE
@@ -46,3 +46,5 @@ wood:
 ```
 
 For this example definition, an order template could use "wood.rare.raw.normal", "wood.rare.raw.stripped", "wood.rare.planks", "wood.rare.fences" and "wood.general" as random groups to pick materials from.
+
+`price` is used to determine the payout for the randomly generated order by multiplying the number of required items with their respective prices. With the example file above, an order requiring the player to gather 96 mangrove logs, 16 pale oak fences and 64 oak logs will have a payout of 96*10 + 16*16 + 64*5 = 1,536.
