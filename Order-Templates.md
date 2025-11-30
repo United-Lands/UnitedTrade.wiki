@@ -46,7 +46,7 @@ The sections inside of `order-items` define the actual order itself, with the fo
 * Section names (e.g. `arbitrary-key-3`) must be unique within their `order-items` section, but don't need to be unique across templates or files.
 * The order generator will add **one random item of each section** to the order. In the pattern above, the generated order will contain three items: one from `arbitrary-key-1`, one from `arbitrary-key-2`and one from `arbitrary-key-3`.
 * `materials` are the the material groups among which the generator choses one
-* `<material_group_name>` is a config key string that refers to a path defined in [materials.yaml](https://github.com/United-Lands/UnitedTrade/wiki/Materials-Config). Each section 
+* `<material_group_name>` is a config key string that refers to a path defined in [materials.yaml](https://github.com/United-Lands/UnitedTrade/wiki/Materials-Config). 
 * `<unit-size>` is the base amount of items that the random `<units>` will be multiplied with. _Example: a unit size of 16 and 2-4 units will result in 32, 48 or 64 items._
 * `<units>`: The minimum and maximum amount of units, written in one string with a dash, e.g. _2-6_
 
