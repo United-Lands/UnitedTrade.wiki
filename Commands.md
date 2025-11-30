@@ -21,8 +21,8 @@ All admin commands run with `/unitedtradeadmin`. This guide uses the shorter ali
         * `currentOrderNo <number>` — Sets the flavour order number that will be displayed as the name of the trade order book, formatted to eight digits (e.g. 'Order No. 00000001') and raised by 1 for each new order. _Default: 0_
         * `applyContractPenalties <true|false>` — If enabled, new orders will carry a contract penalty (defined by `contractPenalty`) that will be deducted from the player's account if the order is not fulfilled in time. _Default: false_
         * `contractPenalty <decimal_number>` — Sets the percentage of the trade order value that will be set as the penalty for not fulfilling the order in time. _Default: 0.1_
-    * addtemplate <template_name> — Adds an order template (as defined in the config files) that this trade point will use to generate new trade order books. Trade points will  not generate orders unless there is at least one template added.
-    * removetemplate <template_name> — Removes an order template from the list of possible order templates this trade point will use for generating trade order books.
+    * `addtemplate <template_name>` — Adds an order template (as defined in the config files) that this trade point will use to generate new trade order books. Trade points will  not generate orders unless there is at least one template added.
+    * `removetemplate <template_name>` — Removes an order template from the list of possible order templates this trade point will use for generating trade order books.
 
 ## Dropoff points
 
