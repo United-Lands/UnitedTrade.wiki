@@ -1,5 +1,3 @@
-# Order Templates
-
 Order templates are loaded from all YAML files in the `\order_templates\` directory of the plugin. There can be as many files as desired to organize your order templates.
 
 Each order template must follow this pattern:
