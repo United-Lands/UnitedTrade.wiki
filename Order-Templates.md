@@ -60,25 +60,68 @@ easy-small-wood-order:
     - "Order for a small barn"
     - "Order for a small farmhouse"
   order-items:
-    item1:
+    foundation:
       materials:
         - wood.common.raw
       unitsize: 32
       units: 1-3
-    item2:
+    walls:
       materials:
         - wood.common.planks
       unitsize: 16
       units: 2-4
-    item3:
+    roof:
       materials:
         - wood.common.parts
       unitsize: 16
       units: 1-3
-    item4:
+    details:
       materials:
         - wood.common.trapdoors
         - wood.common.fences
       unitsize: 8
       units: 1-3
 ```
+
+Example materials.yaml: 
+```
+wood:
+  common:
+    raw:
+      price: 8
+      materials:
+        - BIRCH_LOG
+        - OAK_LOG
+    planks:
+      price: 8
+      materials:
+        - BIRCH_PLANKS
+        - OAK_PLANKS
+    fences:
+      price: 12
+      materials:
+        - BIRCH_FENCE
+        - BIRCH_FENCE_GATE
+        - OAK_FENCE
+        - OAK_FENCE_GATE
+    parts:
+      price: 10
+      materials:
+        - BIRCH_STAIRS
+        - OAK_STAIRS
+        - BIRCH_SLAB
+        - OAK_SLAB
+    trapdoors:
+      price: 12
+      materials:
+        - BIRCH_TRAPDOOR
+        - OAK_TRAPDOOR
+```
+In this example, the order generator will require the player to gather:
+
+* 32, 64 or 96 blocks of birch or oak logs 
+* 32, 48 or 64 blocks of birch or oak planks
+* 16, 32 or 48 blocks of birch or oak stairs or slabs
+* Either
+    * 8, 16 or 24 birch or oak fences **or**
+    * 8, 16 or 24 birch or oak trapdoors
