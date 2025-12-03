@@ -13,22 +13,22 @@ unique-order-template-key:
   order-items:
     arbitrary-key-1:
       materials:
-        - <material_group_name>
-        - <material_group_name>
+        - <material_name>
+        - <material_name>
         - ...
       unitsize: <number>
       units: <number>-<number>
     arbitrary-key-2:
       materials:
-        - <material_group_name>
-        - <material_group_name>
+        - <material_name>
+        - <material_name>
         - ...
       unitsize: <number>
       units: <number>-<number>
     arbitrary-key-3:
       materials:
-        - <material_group_name>
-        - <material_group_name>
+        - <material_name>
+        - <material_name>
         - ...
       unitsize: <number>
       units: <number>-<number>
@@ -43,10 +43,9 @@ The sections inside of `order-items` define the actual order itself, with the fo
 
 * Section names (e.g. `arbitrary-key-3`) must be unique within their `order-items` section, but don't need to be unique across templates or files.
 * The order generator will add **one random item of each section** to the order. In the pattern above, the generated order will contain three items: one from `arbitrary-key-1`, one from `arbitrary-key-2`and one from `arbitrary-key-3`.
-* `materials` are the the material groups among which the generator choses one
-* `<material_group_name>` is a config key string that refers to a path defined in [materials.yaml](https://github.com/United-Lands/UnitedTrade/wiki/Materials-Config). 
+* `materials` are the the material names among which the generator choses one. `<material_name>` is a Bukkit material (e.g. OAK_LOG) or namespaced custom item name (e.g. `mynamespace:my_custom_item`). The material also needs to be defined in [prices.yaml](https://github.com/United-Lands/UnitedTrade/wiki/Price-Config), otherwise it will be priced at 0.
 * `unitsize` is the base amount of items that the random `<units>` will be multiplied with. _Example: a unit size of 16 and 2-4 units will result in 32, 48 or 64 items._
-* `units`: The minimum and maximum amount of units, written in one string with a dash, e.g. _2-6_
+* `units`: The minimum and maximum amount of units, written in one string with a dash, e.g. _2-6_. If only one number is given, that will be used as a fixed unit number.
 
 ## Example
 
@@ -60,64 +59,35 @@ easy-small-wood-order:
   order-items:
     foundation:
       materials:
-        - wood.common.raw
+        - OAK_LOG
+        - BIRCH_LOG
       unitsize: 32
       units: 1-3
     walls:
       materials:
-        - wood.common.planks
+        - OAK_PLANKS
+        - BIRCH_PLANKS
       unitsize: 16
       units: 2-4
     roof:
       materials:
-        - wood.common.parts
+        - OAK_STAIRS
+        - BIRCH_STAIRS
       unitsize: 16
       units: 1-3
     details:
       materials:
-        - wood.common.trapdoors
-        - wood.common.fences
+        - OAK_TRAPDOOR
+        - BIRCH_TRAPDOOR
+        - OAK_FENCE
+        - BIRCH_FENCE
       unitsize: 8
       units: 1-3
 ```
 
-Example materials.yaml: 
-```
-wood:
-  common:
-    raw:
-      price: 8
-      materials:
-        - BIRCH_LOG
-        - OAK_LOG
-    planks:
-      price: 8
-      materials:
-        - BIRCH_PLANKS
-        - OAK_PLANKS
-    fences:
-      price: 12
-      materials:
-        - BIRCH_FENCE
-        - OAK_FENCE
-    parts:
-      price: 10
-      materials:
-        - BIRCH_STAIRS
-        - OAK_STAIRS
-        - BIRCH_SLAB
-        - OAK_SLAB
-    trapdoors:
-      price: 12
-      materials:
-        - BIRCH_TRAPDOOR
-        - OAK_TRAPDOOR
-```
 In this example, the order generator will require the player to gather:
 
 * 32, 64 or 96 blocks of birch or oak logs 
 * 32, 48 or 64 blocks of birch or oak planks
-* 16, 32 or 48 blocks of birch or oak stairs or slabs
-* Either
-    * 8, 16 or 24 birch or oak fences **or**
-    * 8, 16 or 24 birch or oak trapdoors
+* 16, 32 or 48 blocks of birch or oak stairs
+* 8, 16 or 24 birch or oak fences or trapdoors
